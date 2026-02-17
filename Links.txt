@@ -1,0 +1,49 @@
+1. https://www.researchgate.net/publication/357236004_Computer_vision_methods_for_visually_impaired_people
+
+2. https://ieeexplore.ieee.org/document/8265385
+
+3. https://www.researchgate.net/publication/371490787_Empowering_computer_vision_to_visually_impaired_people_for_satisfactory_movements_through_Artificial_Intelligence_Machine_Learning_with_the_help_of_nano-chemical_concepts_Section_A-Research_paper_Empo
+
+4. https://www.sciencedirect.com/science/article/pii/S0141938223000240
+
+5. https://www.researchgate.net/publication/308041544_Computer_Vision_based_Assistive_Technology_for_Blind_and_Visually_Impaired_People
+
+6. https://arxiv.org/pdf/1905.07844
+
+7. https://turcomat.org/index.php/turkbilmat/article/download/6193/5139/11412
+
+8. https://journal.binus.ac.id/index.php/EMACS/article/view/6923/4196
+
+9. https://openaccess.thecvf.com/content/CVPR2021W/MAI/papers/Mahendran_Computer_Vision-Based_Assistance_System_for_the_Visually_Impaired_Using_Mobile_CVPRW_2021_paper.pdf
+
+10. https://www.irejournals.com/formatedpaper/1704645.pdf
+
+11. unlocked link: https://sci-hub.se/https://link.springer.com/chapter/10.1007/978-3-642-15687-8_17
+
+    actual link: https://link.springer.com/chapter/10.1007/978-3-642-15687-8_17
+
+12. https://www.researchgate.net/profile/Jamal-Zraqou/publication/334811299_Real-Time_Objects_Recognition_Approach_for_Assisting_Blind_People/links/5d41deac299bf1995b5b6dc8/Real-Time-Objects-Recognition-Approach-for-Assisting-Blind-People.pdf
+
+13. https://jnao-nu.com/Vol.%2015,%20Issue.%2001,%20January-June%20:%202024/247_online.pdf
+
+14. unlocked link: https://sci-hub.se/https://link.springer.com/chapter/10.1007/978-981-33-4859-2_55
+
+    actual link: https://link.springer.com/chapter/10.1007/978-981-33-4859-2_55
+
+15. https://www.researchgate.net/publication/375153176_Empowering_the_Blind_AI-Assisted_Solutions_for_Visually_Impaired_People
+
+16. https://www.mdpi.com/2079-9292/10/22/2756
+
+17. unlocked link: https://sci-hub.se/https://ieeexplore.ieee.org/abstract/document/6229180
+
+    acutal link: https://ieeexplore.ieee.org/abstract/document/6229180
+
+18. unlocked link: https://sci-hub.se/https://ieeexplore.ieee.org/abstract/document/7489256
+
+    actual link: https://ieeexplore.ieee.org/abstract/document/7489256
+
+19. pdf:  https://dl.acm.org/doi/pdf/10.1145/3487923.3487929
+
+    site: https://dl.acm.org/doi/abs/10.1145/3487923.3487929
+
+20. https://www.mdpi.com/1424-8220/22/12/4537
